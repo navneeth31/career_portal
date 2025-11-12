@@ -24,7 +24,6 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-12">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
-            <img src="../logo.png" alt="GCTC Logo" className="h-8 w-8" />
             <span className="text-xl font-bold text-blue-700">CareerPortal</span>
           </Link>
 
