@@ -2,7 +2,7 @@
 
 A modern and responsive web application designed to help students and job seekers with their placement preparation and career guidance. The platform offers comprehensive tools for resume building, job tracking, and mock interview preparation.
 
-**Website:** [https://funverse.netlify.app/](https://funverse.netlify.app/)
+**Website:** [https://placement-guidance.onrender.com/](https://placement-guidance.onrender.com/)
 
 ## Key Features
 
